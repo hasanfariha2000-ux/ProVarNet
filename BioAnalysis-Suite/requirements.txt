@@ -1,0 +1,24 @@
+# Bioinformatics Analysis Suite - Combined Requirements
+# ========================================================
+# This file contains dependencies for both:
+#   - Phylogeny Analysis Tool (phylogeny-tool/)
+#   - ProVarNet (provarnet/)
+
+# Core Scientific Libraries
+biopython==1.86
+pandas==2.3.3
+numpy==2.2.6
+matplotlib==3.5.2
+
+# GUI Frameworks
+PyQt5==5.15.11
+PyQtWebEngine==5.15.7
+
+# Visualization & Analysis
+py3Dmol==2.5.3
+seaborn==0.13.2
+plotly==6.5.0
+networkx==3.4.2
+
+# Web & API
+requests==2.32.5
